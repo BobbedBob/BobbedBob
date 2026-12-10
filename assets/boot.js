@@ -58,16 +58,16 @@
         if (done) return;
         const projects = document.querySelectorAll("#projects a.alink").length;
         const lines = [
-            ["BobBIOS v20.26 (c) bobby, all rights reserved-ish", ""],
+            ["BobBIOS v20.26 (c) bobby, all rights reserved", ""],
             ["", ""],
-            ["memory check", "640K, plenty"],
-            ["detecting caffeine", "LOW"],
-            ["loading friends.dll", "OK"],
+            ["memory check", "512KB"],
+            ["caffeine levels", "WARNING"],
+            ["loading /home/bobby/friends", "OK"],
             ["loading projects/", `${projects} found`],
             ["loading blog/", `${window.bob && window.bob.blog ? window.bob.blog.posts.length : "some"} posts`],
-            ["mounting /dev/brain", "FAILED (maths overflow)"],
-            ["retrying /dev/brain", "OK"],
-            ["starting bobbedbob.io", ""],
+            ["mounting /dev/brain", "FAILED (not found)"],
+            ["mounting /dev/computer", "OK"],
+            ["starting bobbedbob.io...", ""],
         ];
         if (seen) {
             const s = window.bob && window.bob.xp ? window.bob.xp.status() : null;
