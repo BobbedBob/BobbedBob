@@ -73,14 +73,7 @@
         el("span", {class: "term-strip-open", "aria-hidden": "true"}, "[^]"),
     );
 
-    const fab = el("button", {
-        type: "button",
-        class: "term-fab",
-        title: "open the terminal",
-        "aria-label": "open the terminal"
-    }, ">_");
-    if (store.get("bob.term.used") !== "1") fab.classList.add("pulse");
-    document.body.append(strip, fab);
+    document.body.append(strip);
     document.body.classList.add("has-strip");
 
     const root = document.documentElement;
@@ -287,7 +280,7 @@
         print(name
             ? `g'day ${name}! welcome back to bobsh, a little terminal for poking around my site.`
             : "g'day! this is bobsh, a little terminal for poking around my site.", "head");
-        print("no tech skills needed: click any of the commands below, or type one and press enter.", "dim");
+        print("click any of the commands below, or type one and press enter.", "dim");
         print("");
         suggest("start here: ", name ? ["help", "projects", "about", "music"] : ["help", "projects", "about", "name"]);
         suggest("games:      ", ["maths", "snake", "stack", "rally"]);
@@ -295,7 +288,7 @@
         print("");
         const latest = bob.blog && bob.blog.posts[0];
         if (latest) {
-            const parts = ["fresh on the blog: "];
+            const parts = ["latest blog post: "];
             if (bob.blog.isNew(latest)) parts.push(el("span", {class: "new-tag"}, "NEW"), " ");
             parts.push(link(latest.title, latest.url));
             printParts(parts);
@@ -309,10 +302,6 @@
             void term.offsetHeight;
             term.classList.add("open");
             document.body.classList.add("term-open");
-        }
-        if (fab.classList.contains("pulse")) {
-            fab.classList.remove("pulse");
-            store.set("bob.term.used", "1");
         }
         if (!greeted) {
             greeted = true;
@@ -443,5 +432,4 @@
         hint.addEventListener("click", open);
     }
     strip.addEventListener("click", open);
-    fab.addEventListener("click", open);
 })();

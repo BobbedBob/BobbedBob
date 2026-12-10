@@ -448,44 +448,7 @@ body.term-open {
     background: #111;
 }
 
-.term-fab {
-    position: fixed;
-    right: 16px;
-    bottom: 56px;
-    z-index: 900;
-    width: 48px;
-    height: 48px;
-    font: inherit;
-    font-size: 18px;
-    font-weight: 700;
-    color: black;
-    background: whitesmoke;
-    border: 2px solid whitesmoke;
-    border-radius: 50%;
-    cursor: pointer;
-}
-
-.term-fab:hover,
-.term-fab:focus-visible {
-    color: whitesmoke;
-    background: black;
-}
-
-.term-fab.pulse {
-    animation: fab-pulse 1.6s ease-out infinite;
-}
-
-@keyframes fab-pulse {
-    0% {
-        box-shadow: 0 0 0 0 rgba(245, 245, 245, 0.6);
-    }
-    100% {
-        box-shadow: 0 0 0 14px rgba(245, 245, 245, 0);
-    }
-}
-
-body.term-open .term-strip,
-body.term-open .term-fab {
+body.term-open .term-strip {
     display: none;
 }
 
@@ -1141,7 +1104,6 @@ body.shake #page {
     .wobble,
     .blink,
     .term-hint,
-    .term-fab.pulse,
     .rainbow-text-animated,
     body.chaos #page *,
     body.chaos #page {
