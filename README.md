@@ -2,6 +2,8 @@
 
 visit [my website!!!](https://bobbedbob.io/)
 
+check out my own git [bobby git services!!!](https://git.bobbedbob.io/)
+
 my stack: *(in order of descending proficiency)*
 
 - Languages: Python, SQL, Lua/Luau, and C/C++
