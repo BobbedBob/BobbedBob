@@ -42,8 +42,7 @@
                 }
             }
             print("");
-            print("tips: tab finishes words for you, up/down brings back old commands, esc closes this.", "dim");
-            print("there might be a few commands that aren't on this list, too.", "dim");
+            print("tip: tab autocompletes!", "dim");
         },
     });
     command("name", {
@@ -238,7 +237,7 @@
             print(`cd: ${target}: no such file or directory`, "err");
         },
     });
-    command("man", {hidden: true, run: () => print("no manual entry. bobby doesn't read manuals either.")});
+    command("man", {hidden: true, run: () => print("no manual entry. RTFM (read the full manual).")});
     command("hi", {hidden: true, run: () => print("hi!! :D")});
     command("hello", {hidden: true, run: () => print("hello!! :D")});
     command("g'day", {hidden: true, run: () => print("g'day mate!! how ya going?")});
