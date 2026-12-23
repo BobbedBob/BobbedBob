@@ -2,13 +2,13 @@
 
 visit [my website!!!](https://bobbedbob.io/)
 
-check out my own git [bobby git services!!!](https://git.bobbedbob.io/)
+**most of my activity is now on my own [Bobby Git Services](https://git.bobbedbob.io/bobby/)**
 
 my stack: *(in order of descending proficiency)*
 
-- Languages: Python, SQL, Lua/Luau, and C/C++
+- Languages: Python, JS/TS, Lua/Luau, and C/C++
 - Backend: Django, Linux *(ubuntu/fedora)*, SQLite and PostgreSQL
-- Frontend: HTML, raw CSS, Bootstrap, HTMX, and Tailwind.
+- Frontend: HTML, raw CSS, Bootstrap, HTMX, Vite, and Tailwind.
 - DevOps: GitHub, Oracle Cloud Infrastructure, Google Cloud Platform, Git and Microsoft Azure.
 - Tools: Jetbrains PyCharm, VSC, and Roblox Studio.
 
@@ -22,6 +22,10 @@ on a side note:
 - maths enjoyer
 
 most of my projects' source code are not public *(for now)*. sorry.
+
+### Portfolio
+
+check [my website](https://bobbedbob.io/) for the most up-to-date information!
 
 web full-stack development:
 
@@ -47,4 +51,3 @@ web full-stack development:
 roblox stuff:
 
 - [Learn more on my Roblox Creator Page](https://create.roblox.com/talent/creators/574283844)
-
